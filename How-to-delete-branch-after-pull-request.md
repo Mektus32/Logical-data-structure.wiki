@@ -2,6 +2,8 @@ _$ git checkout master_
 
 _$ git pull --rebase_
 
-_$ git branch -d **branch_name**_   > Локальное удаление ветки
+# Локальное удаление ветки
+_$ git branch -d **branch_name**_  
 
-_$ git push --delete origin **branch_name**_   > Удаление ветки с сервера
+# Удаление ветки с сервера
+_$ git push --delete origin **branch_name**_  
