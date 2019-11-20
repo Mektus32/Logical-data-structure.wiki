@@ -1,4 +1,7 @@
-`std::string format(const char *fmt, ...)
+`#include <vector>
+ #include <string>
+ #include <cstdarg>
+std::string format(const char *fmt, ...)
 {
     va_list args;
     va_start(args, fmt);
